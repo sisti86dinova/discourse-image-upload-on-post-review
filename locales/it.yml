@@ -1,0 +1,15 @@
+it:
+  theme_metadata:
+    description: "Aggiunge un pulsante di caricamento immagini all'editor dei post nella coda di revisione (di default solo per lo staff)."
+    settings:
+      allow_category_moderators: "Mostra il pulsante anche ai revisori non staff (moderatori di categoria). I permessi di upload lato server restano comunque validi."
+      allow_svg: "Consenti immagini SVG. Disattivato di default: l'SVG è il formato immagine più rischioso, anche se Discourse lo sanifica lato server."
+  review_upload:
+    button_title: "Carica immagine"
+    uploading: "Caricamento immagine in corso…"
+    busy: "C'è già un caricamento in corso per questo editor."
+    not_review_editor: "Questo pulsante funziona solo nell'editor della coda di revisione."
+    editor_unavailable: "L'editor è stato chiuso o disabilitato prima della fine del caricamento. L'immagine non è stata inserita."
+    invalid_file: "Qui si possono caricare solo immagini (%{extensions})."
+    invalid_response: "Il server ha restituito una risposta inattesa. L'immagine non è stata inserita."
+    no_extensions: "Su questo sito non è autorizzata nessuna estensione immagine."

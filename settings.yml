@@ -1,0 +1,7 @@
+allow_category_moderators:
+  type: bool
+  default: false
+
+allow_svg:
+  type: bool
+  default: false

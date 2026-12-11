@@ -1,0 +1,15 @@
+en:
+  theme_metadata:
+    description: "Adds an image upload button to the post editor of the review queue (staff only by default)."
+    settings:
+      allow_category_moderators: "Also show the button to non-staff reviewers (category group moderators). Server-side upload permissions still apply."
+      allow_svg: "Allow SVG images. Disabled by default: SVG is the riskiest image format, even though Discourse sanitizes it on the server."
+  review_upload:
+    button_title: "Upload image"
+    uploading: "Uploading image…"
+    busy: "An upload is already in progress for this editor."
+    not_review_editor: "This button only works in the review queue editor."
+    editor_unavailable: "The editor was closed or disabled before the upload finished. The image was not inserted."
+    invalid_file: "Only image files can be uploaded here (%{extensions})."
+    invalid_response: "The server returned an unexpected response. The image was not inserted."
+    no_extensions: "No image extensions are authorized on this site."
