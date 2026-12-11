@@ -149,6 +149,7 @@ Manual checklist for a staging instance:
 
 ```
 .
+├── LICENSE
 ├── about.json
 ├── settings.yml
 ├── locales/
@@ -162,4 +163,4 @@ Manual checklist for a staging instance:
 
 ## License
 
-MIT
+[MIT](LICENSE)
